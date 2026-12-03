@@ -21,7 +21,7 @@ shinyServer(function(input,output){
     dx = seq(lowlim, upperlim, 0.01)
     polygon(x = c(lowlim, dx, upperlim), 
             y = c(0, dnorm(dx, mean = mu, sd = sigma),0),
-            border = 1, lwd = 2, col = 1)
+            border = 1, lwd = 2, col = okabe_ito[9])
     
     # shade from 0 to +1
     lowlim = 0
@@ -29,7 +29,7 @@ shinyServer(function(input,output){
     dx = seq(lowlim, upperlim, 0.01)
     polygon(x = c(lowlim, dx, upperlim), 
             y = c(0, dnorm(dx, mean = mu, sd = sigma),0),
-            border = 1, lwd = 2, col = 3)
+            border = 1, lwd = 2, col = okabe_ito[3])
     
     # shade from -2 to -1
     lowlim = -2
@@ -37,7 +37,7 @@ shinyServer(function(input,output){
     dx = seq(lowlim, upperlim, 0.01)
     polygon(x = c(lowlim, dx, upperlim), 
             y = c(0, dnorm(dx, mean = mu, sd = sigma),0),
-            border = 1, lwd = 2, col = 1)
+            border = 1, lwd = 2, col = okabe_ito[9])
     
     # shade from -3 to -2
     lowlim = -3
@@ -45,7 +45,7 @@ shinyServer(function(input,output){
     dx = seq(lowlim, upperlim, 0.01)
     polygon(x = c(lowlim, dx, upperlim), 
             y = c(0, dnorm(dx, mean = mu, sd = sigma),0),
-            border = 1, lwd = 2, col = 1)
+            border = 1, lwd = 2, col = okabe_ito[9])
     
     # shade from -4 to -3
     lowlim = -4
@@ -53,7 +53,7 @@ shinyServer(function(input,output){
     dx = seq(lowlim, upperlim, 0.01)
     polygon(x = c(lowlim, dx, upperlim), 
             y = c(0, dnorm(dx, mean = mu, sd = sigma),0),
-            border = 1, lwd = 2, col = 1)
+            border = 1, lwd = 2, col = okabe_ito[9])
     
     # shade from +2 to +1
     lowlim = +1
@@ -81,7 +81,7 @@ shinyServer(function(input,output){
     
     legend(x = "topleft", 
            legend = c("50.00%", "34.13%", "13.59%", "2.14%", "0.14%"),
-           fill = c(1,3,8,6,2), cex = 1.5, bty = "n",
+           fill = c(9,3,8,6,2), cex = 1.5, bty = "n",
            title = "percentage of outcomes")
     
     

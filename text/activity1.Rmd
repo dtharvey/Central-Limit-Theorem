@@ -6,11 +6,11 @@ output: html_fragment
 
 #### Visualizing the Central Limit Theorem
 
-The figure on the right shows histograms for two distributions, each consisting of 5000 samples drawn from a population whose actual distribution is defined by the pop-up menu. If we draw 5000 samples from this population one-at-a-time, we obtain the distribution on the left. If we collect 5000 samples, each of size $n$, where $n$ is an integer between 2 and 50, we obtain the distribution on the right. The mean and the standard deviation for each distribution is shown above the histogram.
+The figure on the right shows histograms for two distributions, each consisting of 5,000 samples drawn from a population whose actual distribution is defined by the pop-up menu. If we draw 5,000 samples from this population one-at-a-time, we obtain the distribution on the left. If we collect 5,000 samples, each of size $n$, where $n$ is an integer between 2 and 50, we obtain the distribution on the right. The mean and the standard deviation for each distribution is shown above the histogram.
 
 **Exercise 1**. Verify that the pop-up menu is set to "normal" and that the slider for "samples to average" is set to 2. In what ways are the two distributions similar to each other and in what ways are they different from each other?
 
-**Exercise 2**. Use the slider to adjust the number of individual samples to average to values of 4, 9, 16, 25, 36, and 49, recording the mean and the standard deviation for each value of $n$. Examine your data and determine the relationship between $\mu_1$ and $\mu_n$, where $\mu_1$ and $\mu_n$ are the mean values for samples of size 1 and of size $n$. What is the relationship between $\sigma_1$ and $\sigma_n$, where $\sigma_1$ and $\sigma_n$ are the standard deviations for samples of size 1 and samples of size $n$.
+**Exercise 2**. Use the slider to adjust the number of individual samples to average to 4, 9, 16, 25, 36, and 49, recording the mean and the standard deviation for each value of $n$. Examine your data and determine the relationship between $\mu_1$ and $\mu_n$, where $\mu_1$ and $\mu_n$ are the mean values for samples of size 1 and of size $n$. What is the relationship between $\sigma_1$ and $\sigma_n$, where $\sigma_1$ and $\sigma_n$ are the standard deviations for samples of size 1 and samples of size $n$.
 
 **Exercise 3**. There are other types of well-defined distributions, including the binomial, Poisson, and uniform distributions. Use the pop-up menu and the slider to explore what happens when you sample these distributions. Explain how your results are consistent with the central limit theorem.
 

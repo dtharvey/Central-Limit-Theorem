@@ -14,4 +14,4 @@ binomial = rbinom(5000,5,0.2)
 poisson = rpois(5000,5)
 
 # set colors
-palette("Okabe-Ito")
+okabe_ito = palette("Okabe-Ito")

@@ -6,7 +6,7 @@ output: html_fragment
 
 #### Limitations on the Central Limit Theorem
 
-The central limit theorem tells us that the distribution of the means of random samples drawn from a population follows a normal distribution even if the population of individual samples itself does not follow a normal distribution. There are a couple of important limitations to this conclusion. One is that the various sources of indeterminate error that affect the measurements we make on individual samples must be independent of each other and of similar magnitude so that no one source of indeterminate error dominates the shape of the final distribution. A second limitation is that the number of individual samples included in the average must generally be greater than approximately 30. The six figures on the right shows this for a population of individual samples that has the shape of a staircase (see figure in upper-left corner, which consists of four uniform distributions). The distribution of means becomes increasingly normal-like as the size of the individual samples increases from 4 (upper right) to 36 (lower right). 
+The central limit theorem tells us that the distribution of the means of random samples drawn from a population follows a normal distribution even if the population of individual samples itself does not follow a normal distribution. There are a couple of important limitations to this description. One is that the various sources of indeterminate error that affect the measurements we make on individual samples must be independent of each other and of similar magnitude so that no one source of indeterminate error dominates the shape of the final distribution. A second limitation is that the number of individual samples included in the average must generally be greater than approximately 30. The six figures on the right shows this for a population of individual samples that has the shape of a staircase (see figure in upper-left corner, which consists of four uniform distributions). The distribution of means becomes increasingly normal-like as the size of the individual samples increases from 4 (upper right) to 36 (lower right). 
 
 #### Source of Simulations
 
@@ -14,17 +14,17 @@ The data for the distributions used in this module were created using `R` and ha
 
 + the normal distribution uses the `rnorm()` function to draw 5000 individual samples from a population with a mean of 25 and a standard deviation of 10
 
-+ the binomial distribution uses the `rbinom()` function to draw 5000 individual samples drawn from a population that is the number of positive results in five trials given a probability of 0.2 for a positive result
++ the binomial distribution uses the `rbinom()` function to draw 5,000 individual samples drawn from a population that is the number of positive results in five trials given a probability of 0.2 for a positive result
 
-+ the Poisson distribution uses the `rpois()` function to draw 5000 individual samples drawn from a population with an average rate of five
++ the Poisson distribution uses the `rpois()` function to draw 5,000 individual samples drawn from a population with an average rate of five
 
-+ the uniform distribution uses the `runif` function to draw 5000 individual samples from a population with a minimum value of 5 and a maximum value of 45
++ the uniform distribution uses the `runif` function to draw 5,000 individual samples from a population with a minimum value of 5 and a maximum value of 45
 
 + the bimodal distribution has 10,000 individual samples, half drawn from a normal distribution with a mean of 10 and a standard deviation of 2, and half drawn from a normal distribution with a mean of 50 and a standard deviation of 5 
 
-+ the staircase distribution is an overlay of four uniform distributions that have 1000, 2500, 5000, and 7500 individual samples with minimum and maximum values of 0 and 25, 25 and 50, 50 and 75, and 75 and 100, respectively
++ the staircase distribution is an overlay of four uniform distributions that have 1000, 2,500, 5,000, and 7,500 individual samples with minimum and maximum values of 0 and 25, 25 and 50, 50 and 75, and 75 and 100, respectively
 
-For more details on the normal, binomial, Poisson, and uniform distributions---including the equations that describe each distribution see the module AC3.0: Distributions of Data.
+For more details on the normal, binomial, Poisson, and uniform distributions---including the equations that describe each distribution see the module [AC3.0: Distributions of Data](https://github.com/dtharvey/Distributions).
 
 #### Additional Resources
 
